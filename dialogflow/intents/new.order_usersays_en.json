@@ -1,0 +1,80 @@
+[
+  {
+    "id": "987eb467-841f-4bfb-8c1f-4164a0f9d71b",
+    "data": [
+      {
+        "text": "hungry",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "45dc19d0-6929-46f3-9bd9-dc105e255e35",
+    "data": [
+      {
+        "text": "Make a fresh order",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "5dac8de7-d882-4d91-9c15-3664a68b4daa",
+    "data": [
+      {
+        "text": "Start a new order",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "c956782a-81d7-4780-b307-a5b66b4b64c5",
+    "data": [
+      {
+        "text": "Order food",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "acb310c1-b834-42e4-964a-518908852c44",
+    "data": [
+      {
+        "text": "place a  new order",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "9a3f88ba-ab1b-4467-a1b3-d8f1946375df",
+    "data": [
+      {
+        "text": "new order",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

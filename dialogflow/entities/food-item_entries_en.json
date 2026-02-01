@@ -1,0 +1,67 @@
+[
+  {
+    "value": "Pav Bhaji",
+    "synonyms": [
+      "Pav Bhaji",
+      "mumbai pav",
+      "Bhaji Pav"
+    ]
+  },
+  {
+    "value": "Chole Bhature",
+    "synonyms": [
+      "Chole Bhature",
+      "Chana Bhatura",
+      "Chole Puri",
+      "Chole with Bhatura"
+    ]
+  },
+  {
+    "value": "Pizza",
+    "synonyms": [
+      "Pizza",
+      "Chesse Pizza",
+      "pizza"
+    ]
+  },
+  {
+    "value": "Mango Lassi",
+    "synonyms": [
+      "Mango Lassi",
+      "Sweet Mango Lassi",
+      "Indian Mango Lassi",
+      "Mango Yogurt Drink"
+    ]
+  },
+  {
+    "value": "Masala Dosa",
+    "synonyms": [
+      "Masala Dosa",
+      "Dosa"
+    ]
+  },
+  {
+    "value": "Vegetable Biriyani",
+    "synonyms": [
+      "Vegetable Biriyani",
+      "Biriyani",
+      "Veg Biriyani",
+      "Veg Pulao"
+    ]
+  },
+  {
+    "value": "Vada Pav",
+    "synonyms": [
+      "Vada Pav",
+      "wada pao",
+      "batata vada pao"
+    ]
+  },
+  {
+    "value": "Samosa",
+    "synonyms": [
+      "Samosa",
+      "Alu Samosa"
+    ]
+  }
+]

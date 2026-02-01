@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Ngrok executable
+ngrok.exe
+
+# Environment variables
+.env
